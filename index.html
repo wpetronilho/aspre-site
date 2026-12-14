@@ -318,6 +318,9 @@ details p{color:var(--nevoa);padding:0 50px 24px 0;font-size:15.5px}
   .hamb{display:block}
   .abertura .wrap,.historia .wrap,.especial .wrap,.metodo .wrap,.check .wrap,.faq .wrap,.contato .wrap{grid-template-columns:1fr;gap:56px}
   .quadro{width:100%;max-width:440px;margin:0 auto}
+  .abertura .wrap{gap:12px}
+  .abertura .quadro{order:-1;max-width:340px}
+  .abertura .cartao-flut{display:none}
   .cartao-flut{left:-10px}
   .grade{grid-template-columns:repeat(2,1fr)}
   .retrato{max-width:460px}
@@ -326,9 +329,7 @@ details p{color:var(--nevoa);padding:0 50px 24px 0;font-size:15.5px}
 @media (max-width:640px){
   .wrap{width:calc(100% - 36px)}
   .abertura{padding-top:96px}
-  .abertura .wrap{gap:8px}
   .abertura .quadro{order:-1;max-width:270px}
-  .abertura .cartao-flut{display:none}
   .faixa .wrap{grid-template-columns:1fr 1fr}
   .fato{border-left:0;border-top:1px solid var(--linha);padding:22px 8px}
   .fato:nth-child(-n+2){border-top:0}
